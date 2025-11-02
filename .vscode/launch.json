@@ -7,9 +7,9 @@
     
     {
       "name": "Python: Current File",
-      "type": "python",
+      "type": "debugpy",
       "request": "launch",
-      "program": "D:\\Users\\ultim\\Desktop\\KBOT\\run.py",
+      "program": "${workspaceRoot}/run.py",
       "console": "integratedTerminal",
       "justMyCode": true
     }

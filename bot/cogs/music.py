@@ -13,7 +13,7 @@ from bot.config import BotConfig
 
 from typing import Optional
 
-from bot.models import Bot, KPlayer, buttons, decorators, autocomplete
+from bot.models import Bot, KPlayer, buttons, decorators
 
 from mafic import Playlist, TrackEndEvent, EndReason
 

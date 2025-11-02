@@ -1,9 +1,8 @@
 from nextcord.ext.commands import Cog
-from nextcord import Interaction, Member, slash_command, errors
+from nextcord import Interaction, errors
 from nextcord.ext import commands
 import traceback
-
-from bot.models import Bot
+from bot.models import Bot, new_slash_command
 
 import time
 
@@ -16,10 +15,9 @@ class __UtilCog(Cog):
     async def on_ready(self) -> None:
         print(f"cog {self.__class__.__name__} loaded")
 
-    @slash_command(dm_permission=False)
+    @new_slash_command(dm_permission=True, integration_types=[0, 1])
     async def ping(self, inter: Interaction[Bot]):
         """Opóźnienie bota."""
-        assert isinstance(inter.user, Member)
 
         before = time.monotonic()
         message = await inter.send("Pong.")

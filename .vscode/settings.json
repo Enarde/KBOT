@@ -1,0 +1,14 @@
+{
+    "[python]": {
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.formatOnSave": true
+    },
+    "flake8.args": [
+        "--max-line-length=199",
+        "--ignore=E203,W503",
+    ],
+    "flake8.ignorePatterns": [
+        "__init__.py"
+    ],
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+}
